@@ -13,3 +13,6 @@ local.properties
 
 # Kotlin/Native
 .kotlin/
+
+# Materi kuliah lokal
+/01 Slide/

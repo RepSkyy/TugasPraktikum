@@ -15,7 +15,7 @@ Ubah `sampleProfile` di `composeApp/src/commonMain/kotlin/id/itera/myprofile/Pro
 
 ## Menjalankan aplikasi
 
-Persyaratan: JDK 17 atau lebih baru, Gradle 8.14, dan Android SDK API 35 untuk target Android.
+Persyaratan: JDK 17 atau lebih baru, Gradle 8.14, dan Android SDK API 35 untuk target Android. Jalankan perintah berikut dari direktori `MyProfileApp`.
 
 ```shell
 gradle :composeApp:run
